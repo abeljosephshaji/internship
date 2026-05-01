@@ -1,0 +1,27 @@
+[
+  {
+    "component_id": "RDBMS_PRIMARY_01",
+    "component_type": "RDBMS",
+    "message": "write latency exceeded 2500ms and failover probe failed",
+    "payload": { "region": "ap-south-1", "latency_ms": 2840, "error_rate": 0.42 }
+  },
+  {
+    "component_id": "RDBMS_PRIMARY_01",
+    "component_type": "RDBMS",
+    "message": "connection pool exhausted",
+    "payload": { "pool": "orders-writer", "active": 240, "max": 240 }
+  },
+  {
+    "component_id": "MCP_HOST_02",
+    "component_type": "MCP",
+    "message": "tool execution timeout after database degradation",
+    "severity_hint": "P1",
+    "payload": { "tool": "profile-sync", "timeout_ms": 10000 }
+  },
+  {
+    "component_id": "CACHE_CLUSTER_01",
+    "component_type": "CACHE",
+    "message": "cache miss rate spiked above 80 percent",
+    "payload": { "miss_rate": 0.83, "nodes": 6 }
+  }
+]
