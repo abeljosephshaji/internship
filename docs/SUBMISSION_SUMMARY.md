@@ -2,7 +2,7 @@
 
 Candidate: Abel
 
-GitHub link: TODO - replace with the actual repository URL after pushing this code to GitHub.
+GitHub link: https://github.com/abeljosephshaji/internship.git
 
 ## Project
 

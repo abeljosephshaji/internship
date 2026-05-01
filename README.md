@@ -2,7 +2,7 @@
 
 Mission-critical Incident Management System for high-volume infrastructure signals. The app ingests raw failure events asynchronously, debounces noisy components into work items, stores raw and structured data separately, and gives responders a live dashboard with RCA-gated closure.
 
-> GitHub repository: add your GitHub URL here before final PDF submission.
+> GitHub repository: https://github.com/abeljosephshaji/internship.git
 
 ## Architecture
 
